@@ -19,5 +19,8 @@ Heat conduction in a cut cube with hp-adaptivity
 ----
 Tranverse Electric mode in parallel plates
 
+![fieldEz](https://user-images.githubusercontent.com/4045792/230057233-ca539c2c-b007-4909-8dd9-48e30cafb906.png)
+
+
 
 
