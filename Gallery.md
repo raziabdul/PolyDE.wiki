@@ -15,3 +15,9 @@ Heat conduction in L-shape with hp-adaptivity
 Heat conduction in a cut cube with hp-adaptivity
 
 <img src="https://user-images.githubusercontent.com/4045792/203107742-ea5a1cc3-976e-4cbf-b73f-66850051dd29.png" alt="drawing" width="600"/>
+
+----
+Tranverse Electric mode in parallel plates
+
+
+
