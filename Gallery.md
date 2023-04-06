@@ -48,7 +48,7 @@ Solution after hp-adaptivity
 ![fieldEzEtalon](https://user-images.githubusercontent.com/4045792/230275327-416024a3-a715-42f2-a44f-ac89bc033444.png)
 
 -------------
-Tranverse Electric mode in a stacked waveguide. Half model. Extreme length-height ratio.
+Tranverse Electric mode in a splitter. Half model. Extreme length-height ratio.
 
 Structure (half):
 ![einsauf3struct](https://user-images.githubusercontent.com/4045792/230278555-ecf1a31e-6a3c-4ecb-8c38-d5f7da5cea0d.png)
