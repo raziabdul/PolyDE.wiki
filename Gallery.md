@@ -32,6 +32,9 @@ Solution with inital mesh:
 
 ![fieldEzBendCoarse](https://user-images.githubusercontent.com/4045792/230257965-048c5975-1e1c-45ce-8074-1cbef90b32af.png)
 
+Solution after hp-adaptivity
+
+![pgplot](https://user-images.githubusercontent.com/4045792/230261630-0c7b1788-6686-4381-a0eb-9d0c21115fec.gif)
 
 
 
