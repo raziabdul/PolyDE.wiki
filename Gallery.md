@@ -36,7 +36,7 @@ Solution after hp-adaptivity
 
 ![pgplot](https://user-images.githubusercontent.com/4045792/230261630-0c7b1788-6686-4381-a0eb-9d0c21115fec.gif)
 
-----
+-------------
 Tranverse Electric mode in an etalon (Fabry-Perot Interferometer)
 
 Inital coarse mesh:
@@ -46,6 +46,20 @@ Inital coarse mesh:
 Solution after hp-adaptivity
 
 ![fieldEzEtalon](https://user-images.githubusercontent.com/4045792/230275327-416024a3-a715-42f2-a44f-ac89bc033444.png)
+
+-------------
+Tranverse Electric mode in a stacked waveguide. Half model. Extreme length-height ratio.
+
+Structure (half):
+![einsauf3struct](https://user-images.githubusercontent.com/4045792/230278555-ecf1a31e-6a3c-4ecb-8c38-d5f7da5cea0d.png)
+
+
+Initial mesh of almost 24k triangles:
+![einsauf3InitMesh24k](https://user-images.githubusercontent.com/4045792/230278610-4d7be752-db53-4620-a623-da3774044f33.png)
+
+Solution after hp-adaptivity
+
+![einsauf3Ez](https://user-images.githubusercontent.com/4045792/230278671-fa94cf77-30ca-4b9b-942f-d917d8117716.png)
 
 
 
