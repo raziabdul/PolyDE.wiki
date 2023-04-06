@@ -61,6 +61,19 @@ Solution after hp-adaptivity
 
 ![einsauf3Ez](https://user-images.githubusercontent.com/4045792/230278671-fa94cf77-30ca-4b9b-942f-d917d8117716.png)
 
+-------------
+Tranverse Electric mode in a splitter. Full model.
+
+Structure:
+![einsauf3fullStruc](https://user-images.githubusercontent.com/4045792/230282130-f858c1d4-458a-4007-a2b9-ddc763f76e0f.png)
+
+Initial mesh of 991 triangles:
+![einsauf3fullInitMesh1k](https://user-images.githubusercontent.com/4045792/230282164-9fcaafac-de74-4f15-8126-1cbfb5cde1e3.png)
+
+Solution after hp-adaptivity with 5 iterations
+![einsauf3fullEz5steps](https://user-images.githubusercontent.com/4045792/230282267-b1231841-2d49-4bc6-a16b-d19c1c523795.png)
+
+
 
 
 
