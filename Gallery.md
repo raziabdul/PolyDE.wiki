@@ -36,5 +36,19 @@ Solution after hp-adaptivity
 
 ![pgplot](https://user-images.githubusercontent.com/4045792/230261630-0c7b1788-6686-4381-a0eb-9d0c21115fec.gif)
 
+----
+Tranverse Electric mode in an etalon (Fabry-Perot Interferometer)
+
+Inital coarse mesh:
+
+![etalonCoarseMesh](https://user-images.githubusercontent.com/4045792/230275276-06e9d231-1c9e-41fb-88cd-c71dfbcac709.png)
+
+Solution after hp-adaptivity
+
+![fieldEzEtalon](https://user-images.githubusercontent.com/4045792/230275327-416024a3-a715-42f2-a44f-ac89bc033444.png)
+
+
+
+
 
 
