@@ -48,7 +48,7 @@ Solution after hp-adaptivity
 ![fieldEzEtalon](https://user-images.githubusercontent.com/4045792/230275327-416024a3-a715-42f2-a44f-ac89bc033444.png)
 
 -------------
-Tranverse Electric mode in a splitter. Half model. Extreme length-height ratio.
+Tranverse Electric mode in a Mach-Zender interferometer. Half model. Extreme length-height ratio.
 
 Structure (half):
 ![einsauf3struct](https://user-images.githubusercontent.com/4045792/230278555-ecf1a31e-6a3c-4ecb-8c38-d5f7da5cea0d.png)
@@ -62,7 +62,7 @@ Solution after hp-adaptivity
 ![einsauf3Ez](https://user-images.githubusercontent.com/4045792/230278671-fa94cf77-30ca-4b9b-942f-d917d8117716.png)
 
 -------------
-Tranverse Electric mode in a splitter. Full model.
+Tranverse Electric mode in a a Mach-Zender interferometer. Full model.
 
 Structure:
 ![einsauf3fullStruc](https://user-images.githubusercontent.com/4045792/230282130-f858c1d4-458a-4007-a2b9-ddc763f76e0f.png)
@@ -72,10 +72,3 @@ Initial mesh of 991 triangles:
 
 Solution after hp-adaptivity with 5 iterations
 ![einsauf3fullEz5steps](https://user-images.githubusercontent.com/4045792/230282267-b1231841-2d49-4bc6-a16b-d19c1c523795.png)
-
-
-
-
-
-
-
