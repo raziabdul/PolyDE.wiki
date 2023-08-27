@@ -12,7 +12,7 @@ Relative permittivity of Silicon is 11.9025.
 
 The 2D model of the waveguide with other domains are constructed as below using a CAD app like LibreCAD:
 
-![arcGeom](https://github.com/raziabdul/PolyDE/assets/4045792/6cedf064-60a9-475b-8305-c5509b8c0154 =50x)
+![arcGeom](https://github.com/raziabdul/PolyDE/assets/4045792/6cedf064-60a9-475b-8305-c5509b8c0154)
 
 A mesh with 11,758 triangles
 
