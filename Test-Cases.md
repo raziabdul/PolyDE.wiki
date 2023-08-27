@@ -13,4 +13,7 @@ A mesh with 11,758 triangles
 
 ![arcMesh11758](https://github.com/raziabdul/PolyDE/assets/4045792/4a532512-47de-4e98-8b8b-72c936408777)
 
-Solution with quadratic triangles, 
+Solution with quadratic triangles:
+
+![solMesh11758p2](https://github.com/raziabdul/PolyDE/assets/4045792/5c7f3736-7bce-4937-9b73-65165fef0ca2)
+
