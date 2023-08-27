@@ -5,6 +5,12 @@ Optical waveguide with a bend
 
 Optical wave propagation along a silicon waveguide with a bend. The walls of the waveguide interface with an empty space.
 
+The width of the straight portion is 1 micron.
+
+The source has wavelength of 1.55 micron.
+
+Relative permittivity of Silicon is 11.9025. 
+
 The 2D model of the waveguide with other domains are constructed as below using a CAD app like LibreCAD:
 
 ![arcGeom](https://github.com/raziabdul/PolyDE/assets/4045792/6cedf064-60a9-475b-8305-c5509b8c0154)
