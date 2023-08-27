@@ -8,3 +8,9 @@ Optical wave propagation along a silicon waveguide with a bend. The walls of the
 The 2D model of the waveguide with other domains are constructed as below using a CAD app like LibreCAD:
 
 ![arcGeom](https://github.com/raziabdul/PolyDE/assets/4045792/6cedf064-60a9-475b-8305-c5509b8c0154)
+
+A mesh with 11,758 triangles
+
+![arcMesh11758](https://github.com/raziabdul/PolyDE/assets/4045792/4a532512-47de-4e98-8b8b-72c936408777)
+
+Solution with quadratic triangles, 
