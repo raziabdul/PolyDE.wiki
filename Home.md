@@ -19,7 +19,7 @@ Mesh of 258 triangles:
 
 ![mesh258](https://github.com/raziabdul/PolyDE/assets/4045792/90ddb22f-aab4-42b3-8897-7c78d2f71594)
 
-Solution with quadratic elements:
+Solution of E_z along x with quadratic elements. The wave is nicely truncated:
 
 phi = 0T
 ![solnE258P2pi0](https://github.com/raziabdul/PolyDE/assets/4045792/4141f58f-9e55-4e87-b12d-353353dbc2d0)
