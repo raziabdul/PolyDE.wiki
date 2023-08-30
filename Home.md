@@ -4,7 +4,7 @@ Examples of 2D electromagnetic waves:
 
 1. TE mode wave propagation in parallel plate waveguide
 
-The width of the air gap is 1mm. The input wave is of length lambda = 1.8 mm
+The width of the air gap is 1mm. The input wave is of length lambda = 1.8 mm corresponding to 166.55 GHz input freq.
 
 We created a 2D domain of the vacuum between the parallel plates of length 7 mm. To construct a terminating port, a PML layer of 1 mm is added. The complete CAD drawing is as below:
 
@@ -23,6 +23,14 @@ Solution with quadratic elements:
 
 phi = 0T
 ![solnE258P2pi0](https://github.com/raziabdul/PolyDE/assets/4045792/4141f58f-9e55-4e87-b12d-353353dbc2d0)
+
+phi = .25T
+![solnE258P2pi90](https://github.com/raziabdul/PolyDE/assets/4045792/91f3aebd-d638-4252-a17b-a1c42c76e52c)
+
+phi = .5T
+![solnE258P2pi180](https://github.com/raziabdul/PolyDE/assets/4045792/46e5bc32-787a-4046-afce-1323a8206423)
+
+
 
 
 
