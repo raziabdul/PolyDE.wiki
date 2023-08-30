@@ -15,6 +15,11 @@ PolyDE reads the data of the model based on the layers in the CAD drawing:
 
 ![parallelPlatesLayers](https://github.com/raziabdul/PolyDE/assets/4045792/7159333b-f9a0-40ed-8a0e-6c165898c022)
 
+The red line for layer labeled 0 denotes Dirichlet BC, a = 0 means homogenous Dirichlet, in this problem corresponds to perfect conductor.
+The black line for layer labeled KONTUR denotes line, no BC applied.
+The cyan line for layer labeled NEUMANN denotes general Neumann BC. In this problem the normal gradient to the line has a complex value b.
+The green line for layer labeled USER 1 denotes a user input port. In this problem it reads the parameter WAVELENGTH in the FEMsettings.txt file of the project directory.
+
 Mesh of 258 triangles:
 
 ![mesh258](https://github.com/raziabdul/PolyDE/assets/4045792/90ddb22f-aab4-42b3-8897-7c78d2f71594)
