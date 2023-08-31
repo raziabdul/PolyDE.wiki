@@ -8,3 +8,7 @@ E_z with 187,403 linear triangles:
 
 
 ![solE187043p1](https://github.com/raziabdul/PolyDE/assets/4045792/6d763a12-67b3-4bc3-a874-a38d9f094355)
+
+E_z with quadratic triangles. 375,134 DoF:
+
+![solE187043p2](https://github.com/raziabdul/PolyDE/assets/4045792/8b65789d-d0d0-47bd-8d45-e8935f952e04)
