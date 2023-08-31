@@ -1,0 +1,10 @@
+Reproducing results in Schober and Kasper 2007 https://doi.org/10.1108/03321640710727782
+
+dxf file:
+
+![bend2dxf](https://github.com/raziabdul/PolyDE/assets/4045792/f5b8b63a-8c8f-4573-bbbb-293d93038025)
+
+E_z with 187,403 linear triangles:
+
+
+![solE187043p1](https://github.com/raziabdul/PolyDE/assets/4045792/6d763a12-67b3-4bc3-a874-a38d9f094355)
