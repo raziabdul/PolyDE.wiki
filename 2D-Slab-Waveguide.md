@@ -2,7 +2,7 @@ A straight dielectric waveguide as in the COMSOL application files https://www.c
 
 dxf file drawing:
 
-![slab4](https://github.com/raziabdul/PolyDE/assets/4045792/f646f701-90be-4bac-bdf7-21d9fc568146)
+<img src="https://github.com/raziabdul/PolyDE/assets/4045792/f646f701-90be-4bac-bdf7-21d9fc568146" width="200" />
 
 The mesh with  11,682 triangles
 
