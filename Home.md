@@ -6,7 +6,7 @@ Examples of 2D electromagnetic waves:
 
 The width of the air gap is 1mm. The input wave is of length lambda = 1.8 mm corresponding to 166.55 GHz input freq.
 
-We created a 2D domain of the vacuum between the parallel plates of length 7 mm. To construct a terminating port, a PML layer of 1 mm is added. The complete CAD drawing is as below:
+We create a 2D domain of the vacuum between the parallel plates of length 7 mm. To construct a terminating port, a PML layer of 1 mm is added. The complete CAD drawing is as below:
 
  
 ![parallelPlatesDxf](https://github.com/raziabdul/PolyDE/assets/4045792/bfd4fe77-634a-450e-8934-50783ee7e6a1)
