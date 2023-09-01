@@ -22,3 +22,12 @@ Solution with quadratic triangles, phase phi=0T:
 
 ![solMesh11758p2](https://github.com/raziabdul/PolyDE/assets/4045792/5c7f3736-7bce-4937-9b73-65165fef0ca2)
 
+Same geometry without surrounding domains. Walls of waveguide set as perfect conductor. No PML
+
+![arc2dxf](https://github.com/raziabdul/PolyDE/assets/4045792/42d9da1b-6d26-4e69-ad3a-04f2eb774150)
+
+Ez solution with 3002 quadratic triangles:
+
+![solMesh3002p2phi0](https://github.com/raziabdul/PolyDE/assets/4045792/999f7eb7-9e09-4ce8-8df9-109ea1d2628d)
+
+
