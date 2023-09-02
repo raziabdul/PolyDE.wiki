@@ -70,5 +70,5 @@ Structure:
 Initial mesh of 991 triangles:
 ![einsauf3fullInitMesh1k](https://user-images.githubusercontent.com/4045792/230282164-9fcaafac-de74-4f15-8126-1cbfb5cde1e3.png)
 
-Solution after hp-adaptivity with 5 iterations
-![einsauf3fullEz5steps](https://user-images.githubusercontent.com/4045792/230282267-b1231841-2d49-4bc6-a16b-d19c1c523795.png)
+Solution with hp-adaptivity with 5 iterations
+![solE789hp](https://github.com/raziabdul/PolyDE/assets/4045792/b1d71556-25d9-4864-b310-5a8ecc4aa137)
