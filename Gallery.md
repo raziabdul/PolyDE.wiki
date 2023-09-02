@@ -29,8 +29,8 @@ Inital coarse mesh:
 ![bendCoarseMesh](https://user-images.githubusercontent.com/4045792/230257826-4601a2f6-afa0-48ce-b5c5-5e9009827230.png)
 
 Solution with inital mesh:
+![solE789p2](https://github.com/raziabdul/PolyDE/assets/4045792/0778292f-8610-4f89-9c96-9c292047eb01)
 
-![fieldEzBendCoarse](https://user-images.githubusercontent.com/4045792/230257965-048c5975-1e1c-45ce-8074-1cbef90b32af.png)
 
 Solution after hp-adaptivity
 
