@@ -43,8 +43,8 @@ Inital coarse mesh:
 ![etalonCoarseMesh](https://user-images.githubusercontent.com/4045792/230275276-06e9d231-1c9e-41fb-88cd-c71dfbcac709.png)
 
 Solution after hp-adaptivity
+![sol-hp](https://github.com/raziabdul/PolyDE/assets/4045792/03b7d735-047a-4390-aead-25b5d5819d62)
 
-![fieldEzEtalon](https://user-images.githubusercontent.com/4045792/230275327-416024a3-a715-42f2-a44f-ac89bc033444.png)
 
 -------------
 Tranverse Electric mode in a Mach-Zender interferometer. Half model. Extreme length-height ratio.
