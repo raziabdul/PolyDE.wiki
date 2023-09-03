@@ -57,8 +57,8 @@ Initial mesh of almost 24k triangles:
 ![einsauf3InitMesh24k](https://user-images.githubusercontent.com/4045792/230278610-4d7be752-db53-4620-a623-da3774044f33.png)
 
 Solution after hp-adaptivity
+![sol1](https://github.com/raziabdul/PolyDE/assets/4045792/b1795812-95c0-4ea9-a7ef-e451be3811d9)
 
-![einsauf3Ez](https://user-images.githubusercontent.com/4045792/230278671-fa94cf77-30ca-4b9b-942f-d917d8117716.png)
 
 -------------
 Tranverse Electric mode in a a Mach-Zender interferometer. Full model.
