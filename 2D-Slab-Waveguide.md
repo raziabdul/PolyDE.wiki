@@ -27,7 +27,8 @@ The mesh with  11,682 triangles
 
 Solution at phi = 0T
 
-![solE11682p2](https://github.com/raziabdul/PolyDE/assets/4045792/9a74f318-0a91-485d-9ae7-7d6dde247613)
+![sol1](https://github.com/raziabdul/PolyDE/assets/4045792/f700a768-c9a6-45d7-b171-ccbba34f08e1)
+
 
 Test Case: 2D Heat conduction with multiple materials
 
