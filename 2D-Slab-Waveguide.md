@@ -29,16 +29,6 @@ Solution at phi = 0T
 
 ![sol1](https://github.com/raziabdul/PolyDE/assets/4045792/f700a768-c9a6-45d7-b171-ccbba34f08e1)
 
+Solution with PML all around the outer domain, phi = 0T. Elements are 14,330
 
-Test Case: 2D Heat conduction with multiple materials
-
-dxf file:
-
- 
-![heatSquare2-1](https://github.com/raziabdul/PolyDE/assets/4045792/1bcb8fb5-2c8d-4677-8656-1ef1e476b495)
-
-Temperature solution with 56 quadratic triangles:
-![solE56p2](https://github.com/raziabdul/PolyDE/assets/4045792/34ffc3da-9139-407c-bc0d-dfb5aff727c4)
-
-
-
+![sol2-e14330p2](https://github.com/raziabdul/PolyDE/assets/4045792/2d48e84b-a682-4072-99d6-2e7371e5ff2d)
