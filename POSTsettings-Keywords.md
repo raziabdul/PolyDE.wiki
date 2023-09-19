@@ -101,3 +101,376 @@ XMAX = 1._DP
 YMIN = 0._DP
 
 YMAX = 1._DP
+
+##Keywords for field quantities for all physics modes
+
+      case ('ACOUSTIC')
+        select case (fieldtype)
+        case ('POTENTIAL')
+        case ('VX')
+        case ('VY')
+        case ('V')
+        case default
+      case ('ELECTROSTATICS')
+        select case (fieldtype)
+        case ('POTENTIAL')
+        case ('EX')
+        case ('EY')
+        case ('E')
+        case ('DX')
+        case ('DY')
+        case ('D')
+        case ('WE')
+        case default
+      case ('FLOW_PROFILE')
+        select case (fieldtype)
+        case ('VZ')
+        case default
+      case ('FLUIDINCOMPR')
+        select case (fieldtype)
+        case ('UX')
+        case ('UY')
+        case ('P')
+        case default
+      case ('FLUIDELINCOMPR')
+        select case (fieldtype)
+        case ('UX')
+        case ('UY')
+        case ('P')
+        case ('POTENTIAL')
+        case default
+      case ('FLUIDELMASSCON')
+        select case (fieldtype)
+        case ('UX')
+        case ('UY')
+        case ('P')
+        case ('POTENTIAL')
+        case ('MASSCON')
+        case default
+      case ('FLUIDELMASSTEP')
+        select case (fieldtype)
+        case ('UX')
+        case ('UY')
+        case ('P')
+        case ('POTENTIAL')
+        case ('MASSCON')
+        case ('T')
+        case default
+      case ('FLUID')
+        select case (fieldtype)
+        case ('UX')
+        case ('UY')
+        case ('USUM')
+        case ('P')
+        case ('T')
+        case ('STREAMLINE')
+        case ('STRESSXX')
+        case ('STRESSYY')
+        case ('SHEARSTRESS')
+        case default
+      case ('HEATTR')
+        select case (fieldtype)
+        case ('T')
+        case ('QX')
+        case ('QY')
+        case ('Q')
+        case default
+      case ('TRANHEATTR')
+        select case (fieldtype)
+        case ('T')
+        case default
+      case ('LAPLACE')
+        select case (fieldtype)
+        case ('POTENTIAL')
+        case ('GRADUX')
+        case ('GRADUY')
+        case ('GRADU')
+        case default
+      case ('MAGNETICVP')
+        select case (fieldtype)
+        case ('AZ')
+        case ('BX')
+        case ('BY')
+        case ('B')
+        case ('HX')
+        case ('HY')
+        case ('H')
+        case ('WM')
+        case default
+      case ('STOKES')
+        select case (fieldtype)
+        case ('UX')
+        case ('UY')
+        case ('USUM')
+        case ('P')
+        case ('T')
+        case default
+      case ('STATCURRENT')
+        select case (fieldtype)
+        case ('POTENTIAL')
+        case ('EX')
+        case ('EY')
+        case ('E')
+        case ('JX')
+        case ('JY')
+        case ('J')
+        case ('IX')
+        case ('IY')
+        case ('I')
+        case ('P')
+        case default
+      case ('TEWAVE')
+        select case (fieldtype)
+        case ('EZ')
+        case ('DZ')
+        case ('WE')
+        case ('HX')
+        case ('HY')
+        case ('H')
+        case ('BX')
+        case ('BY')
+        case ('B')
+        case ('WM')
+        case ('SX')
+        case ('SY')
+        case ('S')
+        case default
+      case ('TMWAVE')
+        select case (fieldtype)
+        case ('HZ')
+        case ('BZ')
+        case ('WM')
+        case ('EX')
+        case ('EY')
+        case ('E')
+        case ('DX')
+        case ('DY')
+        case ('D')
+        case ('WE')
+        case ('SX')
+        case ('SY')
+        case ('S')
+        case default
+      case ('THERMOELECTRIC')
+        select case (fieldtype)
+        case ('T')
+        case ('POTENTIAL')
+        case ('QX')
+        case ('QY')
+        case ('JX')
+        case ('JY')
+        case default
+      case ('PLANE STRAIN')
+        select case (fieldtype)
+        case ('DEL-X')
+        case ('DEL-Y')
+        case default
+      case ('PLANE STRESS')
+        select case (fieldtype)
+        case ('DEL-X')
+        case ('DEL-Y')
+        case ('VAN MISES STRESS','VON MISES STRESS')
+        case ('TRESCA STRESS')
+        case default
+      case ('THERMOELASTIC')
+        select case (fieldtype)
+        case ('DEL-X')
+        case ('DEL-Y')
+         case ('T')
+        case default
+      case ('GRAVITOELASTIC')
+        select case (fieldtype)
+        case ('DEL-X')
+        case ('DEL-Y')
+         case ('GPOTENTIAL')
+        case default
+      case ('PIEZOELECTRIC')
+        select case (fieldtype)
+        case ('DEL-X')
+        case ('DEL-Y')
+         case ('POTENTIAL')
+        case default
+      case ('PIEZOPYROELEC')
+        select case (fieldtype)
+        case ('DEL-X')
+        case ('DEL-Y')
+        case ('POTENTIAL')
+        case ('T')
+        case default
+      case default
+      select case (physics)
+      case ('ACOUSTIC')
+        select case (fieldtype)
+        case ('V')
+        case default
+      case ('ELECTROSTATICS')
+        select case (fieldtype)
+        case ('E')
+        case ('D')
+        case default
+      case ('FLOW_PROFILE')
+        select case (fieldtype)
+        case default
+      case ('FLUIDINCOMPR')
+        select case (fieldtype)
+        case ('USUM')
+        case default
+      case ('FLUIDELINCOMPR')
+        select case (fieldtype)
+        case ('USUM')
+        case default
+      case ('FLUIDELMASSCON')
+        select case (fieldtype)
+        case ('USUM')
+        case default
+      case ('FLUIDELMASSTEP')
+        select case (fieldtype)
+        case ('USUM')
+        case default
+      case ('FLUID')
+        select case (fieldtype)
+        case ('U')
+        case default
+      case ('HEATTR')
+        select case (fieldtype)
+        case ('QX')
+        case ('Q')
+        case default
+      case ('LAPLACE')
+        select case (fieldtype)
+        case ('GRADU')
+        case default
+      case ('MAGNETICVP')
+        select case (fieldtype)
+        case ('B')
+        case ('H')
+        case default
+      case ('STOKES')
+        select case (fieldtype)
+        case ('U')
+        case default
+      case ('STATCURRENT')
+        select case (fieldtype)
+        case ('E')
+        case ('J')
+        case ('I')
+        case default
+      case ('TEWAVE')
+        select case (fieldtype)
+        case ('H')
+        case ('B')
+        case ('S')
+        case default
+      case ('TMWAVE')
+        select case (fieldtype)
+        case ('E')
+        case ('D')
+        case ('S')
+        case default
+      case ('THERMOELECTRIC')
+        select case (fieldtype)
+        case ('Q')
+        case ('J')
+        case default
+      case ('PLANE STRAIN')
+        select case (fieldtype)
+        case ('DISPLACEMENT')
+        case default
+      case ('PLANE STRESS')
+        select case (fieldtype)
+        case ('DISPLACEMENT')
+        case default
+      case ('THERMOELASTIC')
+        select case (fieldtype)
+        case ('DISPLACEMENT')
+        case default
+      case ('GRAVITOELASTIC')
+        select case (fieldtype)
+        case ('DISPLACEMENT')
+        case default
+      case ('PIEZOELECTRIC')
+        select case (fieldtype)
+        case ('DISPLACEMENT')
+        case default
+      case ('PIEZOPYROELEC')
+        select case (fieldtype)
+        case ('DISPLACEMENT')
+        case default
+      case default
+      select case (physics)
+      case ('ACOUSTIC')
+        select case (fieldtype)
+        case default
+      case ('ELECTROSTATICS')
+        select case (fieldtype)
+        case ('MAXWELL STRESS')
+        case default
+      case ('FLOW_PROFILE')
+        select case (fieldtype)
+        case default
+      case ('FLUIDINCOMPR')
+        select case (fieldtype)
+        case default
+      case ('FLUIDELINCOMPR')
+        select case (fieldtype)
+        case default
+      case ('FLUIDELMASSCON')
+        select case (fieldtype)
+        case default
+      case ('FLUIDELMASSTEP')
+        select case (fieldtype)
+        case default
+      case ('FLUID')
+        select case (fieldtype)
+        case ('STRESS')
+        case default
+      case ('HEATTR')
+        select case (fieldtype)
+        case default
+      case ('LAPLACE')
+        select case (fieldtype)
+        case default
+      case ('MAGNETICVP')
+        select case (fieldtype)
+        case default
+      case ('STOKES')
+        select case (fieldtype)
+        case default
+      case ('STATCURRENT')
+        select case (fieldtype)
+        case default
+      case ('TEWAVE')
+        select case (fieldtype)
+        case default
+      case ('TMWAVE')
+        select case (fieldtype)
+        case default
+      case ('THERMOELECTRIC')
+        select case (fieldtype)
+        case default
+      case ('PLANE STRAIN')
+        select case (fieldtype)
+        case ('STRESS')
+        case default
+      case ('PLANE STRESS')
+        select case (fieldtype)
+        case ('STRESS')
+        case default
+      case ('THERMOELASTIC')
+        select case (fieldtype)
+        case ('STRESS')
+        case default
+      case ('GRAVITOELASTIC')
+        select case (fieldtype)
+        case ('STRESS')
+        case default
+      case ('PIEZOELECTRIC')
+        select case (fieldtype)
+        case ('STRESS')
+        case default
+      case ('PIEZOPYROELEC')
+        select case (fieldtype)
+        case ('STRESS')
+        case default
+      case default
+
