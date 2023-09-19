@@ -1,5 +1,7 @@
 Keyword-value pairs for various parameters for visualization.
 
+Keywords with character values
+
 DATATYPE = GRID
 
 DISPLAYDEVICE = /WX
@@ -26,24 +28,58 @@ SHAPE = UNDEFORMED
 
 VTK_FILE = DATA
 
+## Keywords with integer values
+
+DIVISION = 100
+
+GRID1 = 20
+
+GRID2 = 20
+
+GRIDX = 20
+
+GRIDY = 20
+
+LINEWIDTH = 1
+
+NATURE = 1
+
+NUMCOLORS = -256
+
+NUMLINES = -30
+
+NX = 20
+
+NY = 20
+
+NZ = 1
 
 
+## Keywords with floating points values
 
+AMIN',            &   !  1
+AMAX',            &   !  2
+ENDX',            &   !  3
+ENDY',            &   !  4
+ENDZ',            &   !  5
+ORIGINX',         &   !  6
+ORIGINY',         &   !  7
+ORIGINZ',         &   !  8
+P1X',             &   !  9
+P1Y',             &   ! 10
+P1Z',             &   ! 11
+P2X',             &   ! 12
+P2Y',             &   ! 13
+P2Z',             &   ! 14
+PHI',             &   ! 15
+STARTX',          &   ! 16
+STARTY',          &   ! 17
+STARTZ',          &   ! 18
+XMIN',            &   ! 19
+XMAX',            &   ! 20
+YMIN',            &   ! 21
+YMAX'/)               ! 22
 
-      integer (I4B)
-100,                  &   !  1
-20,                   &   !  2
-20,                   &   !  3
-20,                   &   !  4
-20,                   &   !  5
-1,                   &   !  6
-1,                   &   !  7
--256,                 &   !  8
--30,                  &   !  9
-20,                  &   ! 10
-20,                  &   ! 11
-1/)                     ! 12
-!
       real (DP)                 :: param_f(n_f)=(/-1._DP,               &   !  1
      &                                            1._DP,                &   !  2
      &                                            0._DP,                &   !  3
@@ -70,39 +106,5 @@ VTK_FILE = DATA
 !
 
 
-DIVISION',        &   !  1
-GRID1',           &   !  2
-GRID2',           &   !  3
-GRIDX',           &   !  4
-GRIDY',           &   !  5
-LINEWIDTH',       &   !  6
-NATURE',          &   !  7
-NUMCOLORS',       &   !  8
-NUMLINES',        &   !  9
-NX',              &   ! 10
-NY',              &   ! 11
-NZ'/)                 ! 12
 
 
-AMIN',            &   !  1
-AMAX',            &   !  2
-ENDX',            &   !  3
-ENDY',            &   !  4
-ENDZ',            &   !  5
-ORIGINX',         &   !  6
-ORIGINY',         &   !  7
-ORIGINZ',         &   !  8
-P1X',             &   !  9
-P1Y',             &   ! 10
-P1Z',             &   ! 11
-P2X',             &   ! 12
-P2Y',             &   ! 13
-P2Z',             &   ! 14
-PHI',             &   ! 15
-STARTX',          &   ! 16
-STARTY',          &   ! 17
-STARTZ',          &   ! 18
-XMIN',            &   ! 19
-XMAX',            &   ! 20
-YMIN',            &   ! 21
-YMAX'/)               ! 22
