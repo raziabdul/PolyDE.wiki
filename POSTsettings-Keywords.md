@@ -181,27 +181,112 @@ GRADU
 
 11. MAGNETICVP: Magnetics with moving conductor
 
+Z
+BX
+BY
+B
+HX
+HY
+H
+WM
+
 12. STATCURRENT: Electrostatics with internal and external current sources
+POTENTIAL
+EX
+EY
+E
+JX
+JY
+J
+IX
+IY
+I
+P
+
 
 13. TEWAVE: TE-mode wave propogation
 
+EZ
+DZ
+WE
+HX
+HY
+H
+BX
+BY
+B
+WM
+SX
+SY
+S
+
+
 14. TMWAVE: TM-mode wave propogation
 
+HZ
+BZ
+WM
+EX
+EY
+E
+DX
+DY
+D
+WE
+SX
+SY
+S
+
+
 15. THERMOELECTRIC: Thermoelectric problem
+T
+POTENTIAL
+QX
+QY
+JX
+JY
+
 
 16. PLANE STRAIN: Static strain problem
+DEL-X
+DEL-Y
+
+
 
 17. PLANE STRESS: Static stress problem
+DEL-X
+DEL-Y
+VAN MISES STRESS,VON MISES STRESS
+TRESCA STRESS
 
 18. THERMOELASTIC: Static thermo-elasticity
 
+DEL-X
+DEL-Y
+T
+
 19. TRANPLSTRAIN: Plain strain from transverse forces
+
 
 20. GRAVITOELASTIC: Coupled gravito-elasticity
 
+DEL-X
+DEL-Y
+GPOTENTIAL
+
+
 21. PIEZOELECTRIC: Piezoelectric problem
 
+DEL-X
+DEL-Y
+POTENTIAL
+
+
 22. PIEZOPYROELEC: Coupled piezo-pyroelectric
+DEL-X
+DEL-Y
+POTENTIAL
+T
 
 
 ## Keywords for electromagnetics computations
