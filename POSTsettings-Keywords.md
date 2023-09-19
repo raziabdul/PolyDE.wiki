@@ -57,54 +57,47 @@ NZ = 1
 
 ## Keywords with floating points values
 
-AMIN',            &   !  1
-AMAX',            &   !  2
-ENDX',            &   !  3
-ENDY',            &   !  4
-ENDZ',            &   !  5
-ORIGINX',         &   !  6
-ORIGINY',         &   !  7
-ORIGINZ',         &   !  8
-P1X',             &   !  9
-P1Y',             &   ! 10
-P1Z',             &   ! 11
-P2X',             &   ! 12
-P2Y',             &   ! 13
-P2Z',             &   ! 14
-PHI',             &   ! 15
-STARTX',          &   ! 16
-STARTY',          &   ! 17
-STARTZ',          &   ! 18
-XMIN',            &   ! 19
-XMAX',            &   ! 20
-YMIN',            &   ! 21
-YMAX'/)               ! 22
+AMIN = -1._DP
 
-      real (DP)                 :: param_f(n_f)=(/-1._DP,               &   !  1
-     &                                            1._DP,                &   !  2
-     &                                            0._DP,                &   !  3
-     &                                            0._DP,                &   !  4
-     &                                            0._DP,                &   !  5
-     &                                            0._DP,                &   !  6
-     &                                            0._DP,                &   !  7
-     &                                            0._DP,                &   !  8
-     &                                            1._DP,                &   !  9
-     &                                            0._DP,                &   ! 10
-     &                                            0._DP,                &   ! 11
-     &                                            0._DP,                &   ! 12
-     &                                            1._DP,                &   ! 13
-     &                                            0._DP,                &   ! 14
-     &                                            0._DP,                &   ! 15
-     &                                            0._DP,                &   ! 16
-     &                                            0._DP,                &   ! 17
-     &                                            0._DP,                &   ! 18
-     &                                            0._DP,                &   ! 19
-     &                                            1._DP,                &   ! 20
-     &                                            0._DP,                &   ! 21
-     &                                            1._DP/)                   ! 22
+AMAX = 1._DP
 
-!
+ENDX = 0._DP
+
+ENDY = 0._DP
+
+ENDZ = 0._DP
+
+ORIGINX = 0._DP
+
+ORIGINY = 0._DP
 
 
+ORIGINZ = 0._DP
 
+P1X = 1._DP
 
+P1Y = 0._DP
+
+P1Z = 0._DP
+
+P2X = 0._DP
+
+P2Y = 1._DP
+
+P2Z = 0._DP
+
+PHI = 0._DP
+
+STARTX = 0._DP
+
+STARTY = 0._DP
+
+STARTZ = 0._DP
+
+XMIN = 0._DP
+
+XMAX = 1._DP
+
+YMIN = 0._DP
+
+YMAX = 1._DP
