@@ -208,6 +208,8 @@ IY
 I
 P
 
+CURRENT: Needs STARTX, STARTY, ENDX, ENDY
+
 
 13. TEWAVE: TE-mode wave propogation
 
@@ -362,5 +364,9 @@ STRESS (tensor. Stress in x-component)
 !      STRUCT         draws the structure
 ## Keywords for electromagnetics computations
 
-SCATTER: Scatter parameters (SWR, transmission and reflection coefficient) along a line
+SCATTER: 
+
+Report scattering parameters (SWR, transmission and reflection coefficients) along a line. Needs STARTX, STARTY, ENDX, ENDY.
+
+
 
