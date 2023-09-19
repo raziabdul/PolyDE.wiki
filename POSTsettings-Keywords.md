@@ -1,34 +1,35 @@
-Keywords for various parameters for visualization.
+Keyword-value pairs for various parameters for visualization.
 
-DATATYPE
-DISPLAYDEVICE
-DRAWINGTYPE
-FIELDTYPE
-INFO
-LINECOLOR
-LOGSCALE
-OUTPUT
-PALETTE
-PNUMBER
-REGION
-SHAPE
-VTK_FILE
+DATATYPE = GRID
+
+DISPLAYDEVICE = /WX
+
+DRAWINGTYPE = FULLPLOT
+
+FIELDTYPE = POTENTIAL
+
+INFO = NO
+
+LINECOLOR = 000000000
+
+LOGSCALE = NO_LOG
+
+OUTPUT = NO
+
+PALETTE = CS
+
+PNUMBER = NO
+
+REGION = ''
+
+SHAPE = UNDEFORMED
+
+VTK_FILE = DATA
 
 
-GRID',               &   !  1
-/WX',                &   !  2
-FULLPLOT',           &   !  3
-POTENTIAL',          &   !  4
-NO',                 &   !  5
-000000000',          &   !  6
-NO_LOG',             &   !  7
-NO',                 &   !  8
-CS',                 &   !  9
-NO',                 &   ! 10
-'',                   &   ! 11
-UNDEFORMED',         &   ! 12
-DATA'/)                  ! 13
-!
+
+
+
       integer (I4B)
 100,                  &   !  1
 20,                   &   !  2
