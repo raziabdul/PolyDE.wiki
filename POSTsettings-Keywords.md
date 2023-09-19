@@ -329,44 +329,63 @@ U (vector)
 STRESS (tensor. Stress in x-component)
 
 ## Keywords for plotting
+      
+ARROWPLOT      draws arrowplot for gradients, inplane-field and Poynting
+                     vector (last two only available for TE-/TMWAVE mode)
+      
+END            plotting / postprocessorwill be stopped
+      
+EXPORTDATA     write values of quantity fieldtype for given grid to file
+                     data.txt
+      
+FIELD          draws color plot of field distribution
+                     (red is positive, blue is negative, green is zero)
+                     (FIELDTYPE, DRAWINGTYPE, NUMCOLORS, AMIN, AMAX and PHI will
+                     have to be specified before the call once. Else the standard
+                     values will be chosen.)
+      
+LINEGRAPH      draws a graph of chosen field quantity along a line defined by
+                     STARTX, STARTY, ENDX and ENDY
+      
+LOSSES         Computes total EM-losses in the domain and EM-losses along a given line.
+      
+MESH           draws the mesh
+      
+MESHQUALITY    draws the mesh's quality depending on the element's inner angles 
+                     (blue is good, red is bad)
+      
+MOUSE          mouse input for two points can be obtained. use mouse cursor and
+                     space key to select point under mouse cursor. first point is
+                     (startx,starty), second (endx,endy)
+      
+OPEN           opens a new graphics window in post
+                     (the extents will have to be specified first)
+      
+POINTVALUE     gives potential value of given point (startx/starty)
+      
+POLYORDER      draws the polynomial order of all elements
+                     (blue is 1, red is 10)
+      
+RESIDUAL       draws the (composed) residual of all elements
+                     (blue is low, red is the maximum residual)
+      
+SCALE          draws box around geometry with size of extends and tick marks.
+                     unit is meters (SI-units)
+      
+SCATTER        scatter parameters (SWR, transmission and reflection
+                     coefficient) along a line
+      
+STRUCT         draws the structure
 
-!      ARROWPLOT      draws arrowplot for gradients, inplane-field and Poynting
-!                     vector (last two only available for TE-/TMWAVE mode)
-!      END            plotting / postprocessorwill be stopped
-!      EXPORTDATA     write values of quantity fieldtype for given grid to file
-!                     data.txt
-!      FIELD          draws color plot of field distribution
-!                     (red is positive, blue is negative, green is zero)
-!                     (FIELDTYPE, DRAWINGTYPE, NUMCOLORS, AMIN, AMAX and PHI will
-!                     have to be specified before the call once. Else the standard
-!                     values will be chosen.)
-!      LINEGRAPH      draws a graph of chosen field quantity along a line defined by
-!                     STARTX, STARTY, ENDX and ENDY
-!      LOSSES         compute total EM-losses in the domain and EM-losses along
-!                     a given line.
-!      MESH           draws the mesh
-!      MESHQUALITY    draws the mesh's quality depending on the element's inner angles 
-!                     (blue is good, red is bad)
-!      MOUSE          mouse input for two points can be obtained. use mouse cursor and
-!                     space key to select point under mouse cursor. first point is
-!                     (startx,starty), second (endx,endy)
-!      OPEN           opens a new graphics window in post
-!                     (the extents will have to be specified first)
-!      POINTVALUE     gives potential value of given point (startx/starty)
-!      POLYORDER      draws the polynomial order of all elements
-!                     (blue is 1, red is 10)
-!      RESIDUAL       draws the (composed) residual of all elements
-!                     (blue is low, red is the maximum residual)
-!      SCALE          draws box around geometry with size of extends and tick marks.
-!                     unit is meters (SI-units)
-!      SCATTER        scatter parameters (SWR, transmission and reflection
-!                     coefficient) along a line
-!      STRUCT         draws the structure
 ## Keywords for electromagnetics computations
 
 SCATTER: 
 
 Report scattering parameters (SWR, transmission and reflection coefficients) along a line. Needs STARTX, STARTY, ENDX, ENDY.
+
+LOSSES:
+
+Needs STARTX, STARTY, ENDX, ENDY.
 
 
 
