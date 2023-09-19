@@ -288,6 +288,12 @@ DEL-Y
 POTENTIAL
 T
 
+23: STOKES
+UX
+UY
+USUM
+P
+T
 
 ## Keywords for electromagnetics computations
 
