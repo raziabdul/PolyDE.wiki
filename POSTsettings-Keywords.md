@@ -474,3 +474,7 @@ YMAX = 1._DP
         case default
       case default
 
+## Keywords for electromagnetics computations
+
+SCATTER: Scatter parameters (SWR, transmission and reflection coefficient) along a line
+
