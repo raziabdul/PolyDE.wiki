@@ -1,6 +1,12 @@
+An optical ring resonator as in the COMSOL application files https://www.comsol.com/model/optical-ring-resonator-notch-filter-22221
+
+Core width is 0.2 micron
+Ring radius is 6.2 micron
+Separation between couplers is 0.72 micron
+  
 dxf file:
 
-![ringreso](https://github.com/raziabdul/PolyDE/assets/4045792/19895fbb-0890-4ceb-8eef-868a2f4c7437)
+<img src="https://github.com/raziabdul/PolyDE/assets/4045792/19895fbb-0890-4ceb-8eef-868a2f4c7437" width="250">
 
 Solution for Ez with ~31k quadratic triangles:
 
