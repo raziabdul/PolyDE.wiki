@@ -111,22 +111,73 @@ YMAX = 1._DP
         V
 
 2. ELECTROSTATICS: Electrostatic problem
+POTENTIAL
+EX
+EY
+E
+DX
+DY
+D
+WE
+
 
 3. FLOW_PROFILE: Steady-state flow
+VZ
 
 4. FLUIDINCOMPR: Steady-state flow of incompressible fluids
+UX
+UY
+P
 
 5. FLUIDELINCOMPR: Coupled electrostatics - Navier Stokes equations
+UX
+UY
+P
+POTENTIAL
+
 
 6. FLUIDELMASSCON: Coupled electrostatics - Navier Stokes equations with molar mass concentration
 
+UX
+UY
+P
+POTENTIAL
+MASSCON
+
 7. FLUIDELMASSTEP: Coupled electrostatics - Navier Stokes - molar mass concentration - temperature
 
+UX
+UY
+P
+POTENTIAL
+MASSCON
+T
+FLUID
+UX
+UY
+USUM
+P
+T
+STREAMLINE
+STRESSXX
+STRESSYY
+SHEARSTRESS
+
 8. HEATTR: Steady-state heat conduction in solid
+T
+QX
+QY
+Q
+
 
 9. TRANHEATTRS: Transient heat conduction in solid
-
+T
 10. LAPLACE: General Poisson's equation
+
+POTENTIAL
+GRADUX
+GRADUY
+GRADU
 
 11. MAGNETICVP: Magnetics with moving conductor
 
