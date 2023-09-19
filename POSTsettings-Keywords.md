@@ -108,7 +108,8 @@ YMAX = 1._DP
         POTENTIAL
         VX
         VY
-        V
+        V,
+
 
 2. ELECTROSTATICS: Electrostatic problem
 POTENTIAL
@@ -119,6 +120,8 @@ DX
 DY
 D
 WE
+
+MAXWELL STRESS (tensor)
 
 
 3. FLOW_PROFILE: Steady-state flow
@@ -135,6 +138,7 @@ UY
 P
 POTENTIAL
 
+USUM (vector)
 
 6. FLUIDELMASSCON: Coupled electrostatics - Navier Stokes equations with molar mass concentration
 
@@ -143,6 +147,7 @@ UY
 P
 POTENTIAL
 MASSCON
+USUM (vector)
 
 7. FLUIDELMASSTEP: Coupled electrostatics - Navier Stokes - molar mass concentration - temperature
 
@@ -245,34 +250,48 @@ QX
 QY
 JX
 JY
-
+Q (vector)
+J (vector)
 
 16. PLANE STRAIN: Static strain problem
 DEL-X
 DEL-Y
-
-
+DISPLACEMENT (vector)
+STRESS (tensor)
 
 17. PLANE STRESS: Static stress problem
 DEL-X
 DEL-Y
 VAN MISES STRESS,VON MISES STRESS
 TRESCA STRESS
+DISPLACEMENT (vector)
+STRESS (tensor)
 
 18. THERMOELASTIC: Static thermo-elasticity
 
 DEL-X
 DEL-Y
 T
+DISPLACEMENT (vector)
+
+STRESS (tensor)
+
 
 19. TRANPLSTRAIN: Plain strain from transverse forces
+DISPLACEMENT (vector)
+
+STRESS (tensor)
 
 
 20. GRAVITOELASTIC: Coupled gravito-elasticity
+DISPLACEMENT (vector)
 
 DEL-X
 DEL-Y
 GPOTENTIAL
+
+STRESS (tensor)
+
 
 
 21. PIEZOELECTRIC: Piezoelectric problem
@@ -280,6 +299,10 @@ GPOTENTIAL
 DEL-X
 DEL-Y
 POTENTIAL
+DISPLACEMENT (vector)
+
+STRESS (tensor)
+
 
 
 22. PIEZOPYROELEC: Coupled piezo-pyroelectric
@@ -287,6 +310,9 @@ DEL-X
 DEL-Y
 POTENTIAL
 T
+DISPLACEMENT (vector)
+
+STRESS (tensor)
 
 23: STOKES
 UX
@@ -294,6 +320,11 @@ UY
 USUM
 P
 T
+U (vector)
+
+24: FLUID
+
+STRESS (tensor. Stress in x-component)
 
 ## Keywords for electromagnetics computations
 
