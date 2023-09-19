@@ -102,15 +102,58 @@ YMIN = 0._DP
 
 YMAX = 1._DP
 
-##Keywords for field quantities for all physics modes
+## Keywords for field quantities for all physics modes
 
-      case ('ACOUSTIC')
-        select case (fieldtype)
-        case ('POTENTIAL')
-        case ('VX')
-        case ('VY')
-        case ('V')
-        case default
+1. ACOUSTIC: Acoustic wave propagation
+        POTENTIAL
+        VX
+        VY
+        V
+
+2. ELECTROSTATICS: Electrostatic problem
+
+3. FLOW_PROFILE: Steady-state flow
+
+4. FLUIDINCOMPR: Steady-state flow of incompressible fluids
+
+5. FLUIDELINCOMPR: Coupled electrostatics - Navier Stokes equations
+
+6. FLUIDELMASSCON: Coupled electrostatics - Navier Stokes equations with molar mass concentration
+
+7. FLUIDELMASSTEP: Coupled electrostatics - Navier Stokes - molar mass concentration - temperature
+
+8. HEATTR: Steady-state heat conduction in solid
+
+9. TRANHEATTRS: Transient heat conduction in solid
+
+10. LAPLACE: General Poisson's equation
+
+11. MAGNETICVP: Magnetics with moving conductor
+
+12. STATCURRENT: Electrostatics with internal and external current sources
+
+13. TEWAVE: TE-mode wave propogation
+
+14. TMWAVE: TM-mode wave propogation
+
+15. THERMOELECTRIC: Thermoelectric problem
+
+16. PLANE STRAIN: Static strain problem
+
+17. PLANE STRESS: Static stress problem
+
+18. THERMOELASTIC: Static thermo-elasticity
+
+19. TRANPLSTRAIN: Plain strain from transverse forces
+
+20. GRAVITOELASTIC: Coupled gravito-elasticity
+
+21. PIEZOELECTRIC: Piezoelectric problem
+
+22. PIEZOPYROELEC: Coupled piezo-pyroelectric
+
+
+
       case ('ELECTROSTATICS')
         select case (fieldtype)
         case ('POTENTIAL')
@@ -121,7 +164,7 @@ YMAX = 1._DP
         case ('DY')
         case ('D')
         case ('WE')
-        case default
+
       case ('FLOW_PROFILE')
         select case (fieldtype)
         case ('VZ')
