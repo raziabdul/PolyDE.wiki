@@ -13,3 +13,21 @@ dxf file:
 Solution for Ez with ~31k quadratic triangles:
 
 ![sol2-e130943p2](https://github.com/raziabdul/PolyDE/assets/4045792/a724a802-f10e-46ab-b3ad-c90b27788a5a)
+
+# Benchmarking with MKL Pardiso
+
+Hardware: AMD Ryzen 5 2600 6-core. 8GB DDR
+
+395,498 triangles. DOF 211,558 (p=1), nnzero = 1,474,368, Rel. err in energy norm = 17.9%
+Solver time = 4.1 secs
+
+Peak Memory 344 MB
+
+for p=2, dof = 842,963, nnzero = 76,662,347, Peak Memory = 1.9 GB, Rel. err = 5.6 %
+
+
+
+
+
+
+
