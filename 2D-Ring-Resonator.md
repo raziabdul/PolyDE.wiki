@@ -18,15 +18,17 @@ Solution for Ez with ~31k quadratic triangles:
 
 Hardware: AMD Ryzen 5 2600 6-core. 8GB DDR
 
-395,498 triangles. DOF 211,558 (p=1), nnzero = 1,474,368, Rel. err in energy norm = 17.9%
-Solver time = 4.1 secs
+395,498 triangles. 
 
+For p = 1, DOF = 211,558 , nnzero = 1,474,368, Rel. err in energy norm = 17.9%
+Pardiso solver time = 4.1 secs
 Peak Memory 344 MB
 
-for p=2, dof = 842,963, nnzero = 76,662,347, Peak Memory = 1.9 GB, Rel. err = 5.6 %
+For p = 2, DOF = 842,963, nnzero = 76,662,347, Rel. err = 5.6 %
+Pardiso solver time = 5.5 secs
+Peak Memory = 1.9 GB
 
-
-
+Mem error for p = 3
 
 
 
