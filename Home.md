@@ -34,12 +34,14 @@ PolyDE reads the domain and boundary data of the model from a *.dxf file. In Lin
 
 PolyDE uses the sketch layers in .dxf to recognize the boundary conditions. The layers for this drawing are as below:
 
+
   
 Save as heat.dxf in ~/PolyDE/Projects/HeatInSquare
 
 In the bash CLI:
 
 $ cd ~/PolyDE/Projects/HeatInSquare
+
 $ acadnet heat.dxf
 
 This generates the model data saved as netin.acd in the folder. This data is needed for meshing with triang
@@ -54,12 +56,34 @@ This generates the mesh data. The mesh looks like
 
 
 
-$
+Now, start the solution process. In Bash,
+
+$ solver
+
+The run the post to visualize the result.
+
+$ post
+
+You should get the solution with this coarse mesh:
 
 
+Change the computation process by editing this line in the project FEMsettings.txt:
+
+ADAPTION_TYPE = HP_ADAPT
+ADAPT_STEPS = 10
+
+Then type:
+
+$ rm solution
+
+$ solver && post
+
+You will see the improved solution. That's it!
+
+ 
 Some examples of PolyDE are in the gallery.
 
-Examples of 2D electromagnetic waves:
+### Examples of 2D electromagnetic waves:
 
 1. TE mode wave propagation in parallel plate waveguide
 
