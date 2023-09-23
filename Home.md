@@ -66,10 +66,12 @@ $ post
 
 You should get the solution with this coarse mesh:
 
+![solCoarse](https://github.com/raziabdul/PolyDE/assets/4045792/217592c2-c5af-4e50-aa8e-722647644f6e)
 
 Change the computation process by editing this line in the project FEMsettings.txt:
 
 ADAPTION_TYPE = HP_ADAPT
+
 ADAPT_STEPS = 10
 
 Then type:
@@ -80,7 +82,8 @@ $ solver && post
 
 You will see the improved solution. That's it!
 
- 
+![solAdapt](https://github.com/raziabdul/PolyDE/assets/4045792/5c305a02-52db-4a4c-92e6-a64c32a73d59)
+
 Some examples of PolyDE are in the gallery.
 
 ### Examples of 2D electromagnetic waves:
