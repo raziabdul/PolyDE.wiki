@@ -1,3 +1,62 @@
+### Quick Start Guide
+
+This quick start guide assumes you successfully installed all the prerequisites for PolyDE.
+
+Uncompress the binary release to your home directory. Set up a project folder HeatInSquare in ~/PolyDE/Projects
+
+Edit the file ~/PolyDE/FEMsettings.txt to include the line
+
+PROJECTPATH = /home/<YourUserID>/PolyDE/Projects/HeatInSquare/
+
+The end / is a must.
+ 
+We're now ready to set up a project. Here's a simple example to run a computation in PolyDE.
+
+We want to solve for the temperature distribution in a square plate where all sides are fixed with temperature values as below:
+
+
+First, set up the project FEMsettings. Edit the file ~/PolyDE/Projects/HeatInSquare/FEMsettings.txt to include
+
+POLYORDER = 1
+
+MAXMESHSIZE = 0.6
+
+SKINNYLIMIT = 26       
+
+LINSYS_DATA_TYPE = DP
+
+PHYSICS_MODE =  HEATTR
+
+ADAPTION_TYPE = NONE
+
+PolyDE reads the domain and boundary data of the model from a *.dxf file. In Linux, the best app to construct a 2D model is LibreCAD. The drawing in LibreCAD looks like this
+
+
+PolyDE uses the sketch layers in .dxf to recognize the boundary conditions. The layers for this drawing are as below:
+
+  
+Save as heat.dxf in ~/PolyDE/Projects/HeatInSquare
+
+In the bash CLI:
+
+$ cd ~/PolyDE/Projects/HeatInSquare
+$ acadnet heat.dxf
+
+This generates the model data saved as netin.acd in the folder. This data is needed for meshing with triang
+
+In the bash CLI:
+
+$ triang
+
+This generates the mesh data. The mesh looks like
+
+
+
+
+
+$
+
+
 Some examples of PolyDE are in the gallery.
 
 Examples of 2D electromagnetic waves:
