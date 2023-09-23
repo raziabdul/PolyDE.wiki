@@ -56,11 +56,15 @@ This generates the mesh data. The mesh looks like
 
 ![mesh1](https://github.com/raziabdul/PolyDE/assets/4045792/673dc2e6-ad18-4e8e-b954-a6304988c7ac)
 
-Now, start the solution process. In Bash,
+To start the solution process, PolyDE needs to know the material data for material "mat". The material file mat.material is found in the example project directory ~/PolyDE/Projects/heatLShape01. Copy the file into the direcory as, then run solver as follows
+
+In the directory ~/PolyDE/Projects/HeatInSquare, do
+
+$ cp ~/PolyDE/Projects/heatLShape01/mat.material .
 
 $ solver
 
-Then, run the post to visualize the result.
+To visualize the result, run post. Post needs the info in POSTsettings.txt provided in the exampled projects. Copy the file as before. Then, run the post to visualize the result.
 
 $ post
 
