@@ -32,11 +32,11 @@ ADAPTION_TYPE = NONE
 
 PolyDE reads the domain and boundary data of the model from a *.dxf file. In Linux, the best app to construct a 2D model is LibreCAD. The drawing in LibreCAD looks like this
 
-
+![geom](https://github.com/raziabdul/PolyDE/assets/4045792/bc51abfe-2b03-46c2-9d6c-c9cfae3e437a)
 
 PolyDE uses the sketch layers in .dxf to recognize the boundary conditions. The layers for this drawing are as below:
 
-![geom](https://github.com/raziabdul/PolyDE/assets/4045792/bc51abfe-2b03-46c2-9d6c-c9cfae3e437a)
+![layers1](https://github.com/raziabdul/PolyDE/assets/4045792/fe13a8a5-ac94-4ff5-b4a8-8dc009560bc8)
 
 Save as heat.dxf in ~/PolyDE/Projects/HeatInSquare
 
@@ -60,7 +60,7 @@ Now, start the solution process. In Bash,
 
 $ solver
 
-The run the post to visualize the result.
+Then, run the post to visualize the result.
 
 $ post
 
