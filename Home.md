@@ -13,7 +13,7 @@ The end / is a must.
 We're now ready to set up a project. Here's a simple example to run a computation in PolyDE.
 
 We want to solve for the temperature distribution in a square plate where all sides are fixed with temperature values as below:
-![domain](https://github.com/raziabdul/PolyDE/assets/4045792/4c248e4f-83be-4c96-8432-464669bead7a)
+![domain](https://github.com/raziabdul/PolyDE/assets/4045792/6f3b809e-6373-4063-95ea-4fc9e8e8ec0f)
 First, set up the project FEMsettings. Edit the file ~/PolyDE/Projects/HeatInSquare/FEMsettings.txt to include
 
 POLYORDER = 1
