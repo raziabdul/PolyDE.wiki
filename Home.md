@@ -13,7 +13,9 @@ The end / is a must.
 We're now ready to set up a project. Here's a simple example to run a computation in PolyDE.
 
 We want to solve for the temperature distribution in a square plate where all sides are fixed with temperature values as below:
+
 ![domain](https://github.com/raziabdul/PolyDE/assets/4045792/6f3b809e-6373-4063-95ea-4fc9e8e8ec0f)
+
 First, set up the project FEMsettings. Edit the file ~/PolyDE/Projects/HeatInSquare/FEMsettings.txt to include
 
 POLYORDER = 1
@@ -31,10 +33,11 @@ ADAPTION_TYPE = NONE
 PolyDE reads the domain and boundary data of the model from a *.dxf file. In Linux, the best app to construct a 2D model is LibreCAD. The drawing in LibreCAD looks like this
 
 
+
 PolyDE uses the sketch layers in .dxf to recognize the boundary conditions. The layers for this drawing are as below:
 
+![geom](https://github.com/raziabdul/PolyDE/assets/4045792/bc51abfe-2b03-46c2-9d6c-c9cfae3e437a)
 
-  
 Save as heat.dxf in ~/PolyDE/Projects/HeatInSquare
 
 In the bash CLI:
@@ -51,9 +54,7 @@ $ triang
 
 This generates the mesh data. The mesh looks like
 
-
-
-
+![mesh1](https://github.com/raziabdul/PolyDE/assets/4045792/673dc2e6-ad18-4e8e-b954-a6304988c7ac)
 
 Now, start the solution process. In Bash,
 
