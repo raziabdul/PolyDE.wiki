@@ -16,6 +16,12 @@ We want to solve for the temperature distribution in a square plate where all si
 
 ![domain](https://github.com/raziabdul/PolyDE/assets/4045792/6f3b809e-6373-4063-95ea-4fc9e8e8ec0f)
 
+This is is essentially solving the PDE
+$$
+-k\nabla^2 T(x,y) = 0
+$$
+with the Dirichlet BCs.
+
 First, set up the project FEMsettings. Edit the file ~/PolyDE/Projects/HeatInSquare/FEMsettings.txt to include
 
 POLYORDER = 1
