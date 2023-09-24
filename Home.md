@@ -48,9 +48,11 @@ Save as heat.dxf in ~/PolyDE/Projects/HeatInSquare
 
 In the bash CLI:
 
+```
 $ cd ~/PolyDE/Projects/HeatInSquare
 
 $ acadnet heat.dxf
+```
 
 This generates the model data saved as netin.acd in the folder. This data is needed for meshing with triang
 
