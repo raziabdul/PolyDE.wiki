@@ -6,7 +6,9 @@ Uncompress the binary release to your home directory. Set up a project folder He
 
 Edit the file ~/PolyDE/FEMsettings.txt to include the line
 
+```
 PROJECTPATH = /home/<YourUserID>/PolyDE/Projects/HeatInSquare/
+```
 
 The end / is a must.
  
